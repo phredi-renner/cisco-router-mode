@@ -95,7 +95,7 @@
    '("\\<\\(alias\\|boot\\|card\\|diagnostic\\|^enable\\|hostname\\|logging\\|radius-server\\|s\\(?:ervice\\|nmp-server\\)\\|v\\(?:ersion\\|tp\\)\\|ip http\\|ntp server\\)\\>"
      . cisco-router-command-face)
    ;; “no” and “shutdown”
-   '("\\<\\(no\\|shutdown\\|down\\|trunk\\|notconnect\\|err-disable\\)\\>" . cisco-router-no-face)
+   '("\\<\\(no\\|shutdown\\|down\\|trunk\\|notconnect\\|err-disabled?\\)\\>" . cisco-router-no-face)
    ;; “up” and “connected”
    '("\\<\\(up\\|connected\\|yes\\|permit\\|enabled\\|Building\\|Current\\|configuration\\)\\>" . cisco-router-up-face)
    ;; “descripiton"
@@ -108,7 +108,7 @@
    ;; Mac Address
    '("\\<\\([0-9A-Fa-f]\\{4\\}.[0-9A-Fa-f]\\{4\\}.[0-9A-Fa-f]\\{4\\}\\|username\\|password\\)\\>" . cisco-router-golden-face)
    ;; Interface names (Ethernet, Vlan, ae, Loopback, etc.)
-   '("\\<\\([a-zA-Z]+[0-9]+/[0-9]+\\|[\\|[a-zA-Z]*Ethernet[0-9]+/[0-9]+/[0-9]+\\|[a-zA-Z]*Ethernet\\([0-9]+\\S+[0-9]+\\)+\\|[a-zA-Z]*Ethernet[0-9]+\\|Vlan[0-9]+\\|vlan [0-9]+\\|ae[0-9]\\S+[0-9]+\\|ae[0-9]+\\|Loopback[0-9]+\\|Tunnel[0-9]+\\|Port-Channel[0-9]+\\|ethernet\\([0-9]+\\S+\\)+\\)\\|Vxlan[0-9]+\\|ethernet[0-9]+\\S+[0-9]+\\|con\\|vty\\>"
+   '("\\<\\([a-zA-Z]+[0-9]+\\(?:/[0-9]+\\)+\\|[\\|[a-zA-Z]*Ethernet[0-9]+/[0-9]+/[0-9]+\\|[a-zA-Z]*Ethernet\\([0-9]+\\S+[0-9]+\\)+\\|[a-zA-Z]*Ethernet[0-9]+\\|Vlan[0-9]+\\|vlan [0-9]+\\|ae[0-9]\\S+[0-9]+\\|ae[0-9]+\\|Loopback[0-9]+\\|Tunnel[0-9]+\\|Port-Channel[0-9]+\\|ethernet\\([0-9]+\\S+\\)+\\)\\|Vxlan[0-9]+\\|ethernet[0-9]+\\S+[0-9]+\\|\\<con\\>\\|\\<vty\\>"
      . cisco-router-interface-face))
 
   "Font-lock rules for `cisco-router-mode'.")
